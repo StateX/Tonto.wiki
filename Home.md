@@ -1,4 +1,4 @@
-Welcome to the Tonto wiki!
+Bienvenido a la Wiki de Tonto!
 
 # Comades basiques
 * Estudiar: abre la carpeta Documentos del equipo
